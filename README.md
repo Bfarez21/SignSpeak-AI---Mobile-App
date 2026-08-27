@@ -38,7 +38,17 @@ Aplicación móvil desarrollada en **Flutter** para el proyecto de titulación *
 * **📐 Ingeniería del Proyecto:** Co-diseño del modelo de base de datos, diagramado UML, levantamiento de requerimientos y prototipado UI/UX del sistema.
 
 ---
+## 📸 Capturas de la Aplicación Móvil (UI/UX)
 
+| Autenticación de Usuario | Detección de Señas (Cámara) |
+| :---: | :---: |
+| ![Login](./screenshots/01-login.jpeg) | ![Detección Cámara](./screenshots/02-deteccion-camara.jpeg) |
+
+| Traducción  | Resultado y Avatar |
+| :---: | :---: |
+| ![Traducción Texto](./screenshots/03-traduccion.jpeg) | ![Resultado](./screenshots/04-traduccion-avatar.jpeg) |
+
+---
 ## 🔗 Repositorios del Ecosistema SignSpeak AI
 
 * ⚙️ **Backend API (Python):** [backend-LenguaSeniasM5A](https://github.com/Bfarez21/backend-LenguaSeniasM5A)
