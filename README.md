@@ -53,4 +53,4 @@ Aplicación móvil desarrollada en **Flutter** para el proyecto de titulación *
 
 * ⚙️ **Backend API (Python):** [backend-LenguaSeniasM5A](https://github.com/Bfarez21/backend-LenguaSeniasM5A)
 * 💻 **Frontend Web (React):** [Lengua-frontend-M5A](https://github.com/Bfarez21/Lengua-frontend-M5A)
-* 📱 **App Móvil (Flutter):** [flutter_application_1](https://github.com/Bfarez21/flutter_application_1)
+* 📱 **App Móvil (Flutter):** [SignSpeak AI - Mobile App](https://github.com/Bfarez21/SignSpeak-AI---Mobile-App)
